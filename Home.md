@@ -81,4 +81,9 @@ Gets compiled to 4*NCOL*NCOL*NCOL SIMD operations + loads/writes
 ...
 ```
 
+On my laptop
+
+![On my laptop](https://github.com/sunpho84/ciccio-s/blob/develop/fxy.pdf)
+
+
 
