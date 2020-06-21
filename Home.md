@@ -85,4 +85,4 @@ Scaling with nthreads, Marconi A3
 
 Scaling on GPU with volume
 
-![Scaling on GPU with volume](https://github.com/qcdcode/ciccio-s/blob/develop/mgpuPerformances.png)
+![Scaling on GPU with volume](https://github.com/qcdcode/ciccio-s/blob/develop/gpuPerformances.png)
