@@ -66,7 +66,7 @@ INLINE_FUNCTION void su3FieldsSumProd(SU3Field<F1>& _field1,const SU3Field<F2>& 
     );
 }
 ```
-This can be called with a generic implementation of the SU3 field, namey 
+This can be called with a generic implementation of the SU3 field, namely 
 `CpuSU3Field`, `SimdSU3Field` or `GpuSU3Field`. If the data is allocated on GPU, a cuda kernel is issued, otherwise the work is assigned to the thread pool. 
 
 The name of the field type represents the chosen layout:
@@ -75,3 +75,14 @@ The name of the field type represents the chosen layout:
 * `GpuSU3Field` a vector with color(row), color(column), real-imaginary and spacetime components
 * `SimdSU3Field` a vector with fused-spacetime, color(row), color(column), real-imaginary and spacetime components, the innermost are incorporated in the intrinsic datatype
 
+Comparison with kokkos
+
+![Comparison with kokkos](https://github.com/qcdcode/ciccio-s/blob/develop/kokkos-ciccios-abc.pdf)
+
+Scaling with nthreads, Marconi A3
+
+![Scaling on Marconi A3](https://github.com/qcdcode/ciccio-s/blob/develop/marconiA3scalingFraction.pdf)
+
+Scaling on GPU with volume
+
+![Scaling on GPU with volume](https://github.com/qcdcode/ciccio-s/blob/develop/mgpuPerformances.pdf)
