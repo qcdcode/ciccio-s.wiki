@@ -77,12 +77,12 @@ The name of the field type represents the chosen layout:
 
 Comparison with kokkos
 
-![Comparison with kokkos](https://github.com/qcdcode/ciccio-s/blob/develop/kokkos-ciccios-abc.pdf)
+![Comparison with kokkos](https://github.com/qcdcode/ciccio-s/blob/develop/kokkos-ciccios-abc.png)
 
 Scaling with nthreads, Marconi A3
 
-![Scaling on Marconi A3](https://github.com/qcdcode/ciccio-s/blob/develop/marconiA3scalingFraction.pdf)
+![Scaling on Marconi A3](https://github.com/qcdcode/ciccio-s/blob/develop/marconiA3scalingFraction.png)
 
 Scaling on GPU with volume
 
-![Scaling on GPU with volume](https://github.com/qcdcode/ciccio-s/blob/develop/mgpuPerformances.pdf)
+![Scaling on GPU with volume](https://github.com/qcdcode/ciccio-s/blob/develop/mgpuPerformances.png)
